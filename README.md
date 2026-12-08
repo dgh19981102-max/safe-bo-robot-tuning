@@ -3,7 +3,7 @@
 English | [中文](README_zh.md)
 
 ![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB)
-![Tests](https://img.shields.io/badge/tests-5%20passed-2ea44f)
+[![CI](https://github.com/dgh19981102-max/safe-bo-robot-tuning/actions/workflows/ci.yml/badge.svg)](https://github.com/dgh19981102-max/safe-bo-robot-tuning/actions/workflows/ci.yml)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
 **Case study page:** https://dgh19981102-max.github.io/safe-bo-robot-tuning/
@@ -81,7 +81,7 @@ python make_figures.py                 # docs/figures/*.png, results/summary.jso
 │   ├── gp.py             Gaussian process from scratch
 │   └── optimizers.py     random search, CMA-ES, BO, safe BO, contextual safe BO
 ├── experiments/          E0 reference, E1 sample efficiency, E2 payload changes, figures
-├── tests/                energy conservation, gravity torque, GP gradient, sklearn match
+├── tests/                energy conservation, gravity torque, GP gradient, sklearn match, EI & SafeBO
 ├── results/              raw traces (JSON) and summary
 └── docs/                 case study page and figures
 ```
