@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this Safe Bayesian Optimisation benchmark or GP implementation, please cite it as below."
+title: "Safe Bayesian Optimisation for Automatic Robot-Arm PID Tuning with Contextual Payload Warm-Start"
+type: software
+authors:
+  - name: "dgh19981102-max"
+repository-code: "https://github.com/dgh19981102-max/safe-bo-robot-tuning"
+url: "https://dgh19981102-max.github.io/safe-bo-robot-tuning/"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-08"
+keywords:
+  - bayesian-optimization
+  - safe-learning
+  - robotics
+  - pid-control
+  - gaussian-processes
